@@ -1,9 +1,0 @@
-{
-  "name": "Docs ENEM",
-  "short_name": "Docs ENEM",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#fff2f7",
-  "theme_color": "#fff2f7",
-  "lang": "pt-BR"
-}
